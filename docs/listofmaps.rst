@@ -81,12 +81,12 @@ PET tracer binding (SUVR) to VAChT (acetylcholine transporter)
 
 ----
 
-alarkurtti2015-raclopride-MNI152-3mm
+alakurt­ti2015-raclopride-MNI152-3mm
 ====================================
 
 **Annotation identifier**
 
-*{'source': 'alarkurtti2015', 'desc': 'raclopride', 'space': 'MNI152', 'res': '3mm'}*
+*{'source': 'alakurt­ti2015', 'desc': 'raclopride', 'space': 'MNI152', 'res': '3mm'}*
 
 **Full description**
 
@@ -101,16 +101,16 @@ PET tracer binding (BPnd) to D2 (dopamine receptor)
 .. code:: python
 
     # get annotation
-    fetch_annotation(source='alarkurtti2015', desc='raclopride', space='MNI152', res='3mm')
+    fetch_annotation(source='alakurt­ti2015', desc='raclopride', space='MNI152', res='3mm')
 
     # describe annotation
-    describe_annotations(('alarkurtti2015', 'raclopride', 'MNI152', '3mm'))
+    describe_annotations(('alakurt­ti2015', 'raclopride', 'MNI152', '3mm'))
 
     # file location
-    # $NEUROMAPS_DATA/alarkurtti2015/raclopride/MNI152/
+    # $NEUROMAPS_DATA/alakurt­ti2015/raclopride/MNI152/
 
     # file name (for surface data, replace L/R to get the other hemisphere)
-    # source-alarkurtti2015_desc-raclopride_space-MNI152_res-3mm_feature.nii.gz
+    # source-alakurt­ti2015_desc-raclopride_space-MNI152_res-3mm_feature.nii.gz
 
 **References**
     - Kati Alakurtti, Jarkko J Johansson, Juho Joutsa, Matti Laine, Lars Bäckman, Lars Nyberg, and Juha O Rinne. Long-term test–retest reliability of striatal and extrastriatal dopamine d2/3 receptor binding: study with [11c] raclopride and high-resolution pet. Journal of Cerebral Blood Flow & Metabolism, 35(7):1199–1205, 2015.
